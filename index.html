@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="Ember & Oak is a fictional neighbourhood cafe serving thoughtful coffee, seasonal plates and very good mornings.">
+  <title>Ember & Oak — Good things, brewed slowly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little more joy in your everyday. <a href="#menu">Explore the menu <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Ember and Oak home">
+      <span class="brand-mark" aria-hidden="true">e<span>&</span>o</span>
+      <span class="brand-name">EMBER <i>&</i> OAK<small>COFFEE · KITCHEN · COMMUNITY</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#menu">The menu</a><a href="#space">The space</a><a href="#visit">Find us</a>
+      <a class="nav-cta" href="#visit">Come on in <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> YOUR NEIGHBOURHOOD, YOUR NEW FAVOURITE</p>
+        <h1>Good things<br>are <em>brewing.</em></h1>
+        <p class="hero-intro">Thoughtful coffee, seasonal plates and a warm seat waiting for you. A little pause in the middle of it all.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">See what's cooking <span>↗</span></a><a class="text-link" href="#story">A little about us <span>↓</span></a></div>
+        <div class="hero-note"><span class="note-star">✳</span><span><strong>Made with care, served with a smile.</strong><small>Independent by nature. Neighbourly by choice.</small></span></div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1400&q=85" alt="Warm, sunlit independent cafe interior">
+        <div class="hero-stamp"><span>GOOD COFFEE</span><b>GOOD<br>COMPANY</b><span>EVERY SINGLE DAY ✳</span></div>
+        <div class="photo-caption">A GOOD PLACE TO LAND <span>— EST. 2024</span></div>
+      </div>
+      <div class="hero-side-label">SLOW MORNINGS · GOOD PEOPLE · GREAT COFFEE</div>
+    </section>
+
+    <section class="ticker" aria-label="What we care about"><div class="ticker-track"><span>GOOD COFFEE</span>✳<span>SEASONAL FOOD</span>✳<span>LOCAL LOVE</span>✳<span>SLOW MOMENTS</span>✳<span>GOOD COFFEE</span>✳<span>SEASONAL FOOD</span>✳<span>LOCAL LOVE</span>✳<span>SLOW MOMENTS</span>✳</div></section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker">01 / A LITTLE INTRODUCTION</div>
+      <div class="intro-content"><h2>Not just a coffee stop.<br><em>A place to belong.</em></h2><div><p class="large-copy">We believe the best things happen when you slow down. When coffee is made with care, ingredients have a story, and there's always room for one more at the table.</p><p>Ember & Oak is a neighbourhood cafe built around the simple pleasure of bringing people together. Pop in for your morning flat white, stay for a long lunch, or just make yourself at home.</p><a class="underlined-link" href="#visit">Get to know your new local <span>↗</span></a></div></div>
+      <div class="intro-image-wrap"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1500&q=85" alt="Freshly brewed coffee being poured into a ceramic cup"><span class="image-tag">A GOOD DAY STARTS HERE</span></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading"><div><div class="section-kicker">02 / THE GOOD STUFF</div><h2>Made fresh.<br><em>Made with feeling.</em></h2></div><p>Little luxuries, everyday favourites and a few things you didn't know you needed.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories"><button class="menu-tab active" role="tab" aria-selected="true" data-menu="coffee">Coffee & drinks</button><button class="menu-tab" role="tab" aria-selected="false" data-menu="brunch">Brunch & plates</button><button class="menu-tab" role="tab" aria-selected="false" data-menu="sweet">Something sweet</button></div>
+      <div class="menu-layout">
+        <div class="menu-list" id="menu-list" aria-live="polite">
+          <article class="menu-item"><div><h3>House flat white</h3><p>Double espresso, silky steamed milk</p></div><strong>£3.40</strong></article>
+          <article class="menu-item"><div><h3>Maple oat latte</h3><p>Our espresso, oat milk, a little maple</p></div><strong>£4.10</strong></article>
+          <article class="menu-item"><div><h3>Slow morning matcha</h3><p>Ceremonial matcha, your milk of choice</p></div><strong>£4.30</strong></article>
+          <article class="menu-item"><div><h3>Seasonal iced tea</h3><p>Cold brewed, fruit-led, made in house</p></div><strong>£3.80</strong></article>
+        </div>
+        <div class="menu-feature"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="Iced coffee on a cafe table"><div class="feature-caption"><span>OUR KIND OF PICK-ME-UP</span><strong>Take the<br>long way round.</strong></div></div>
+      </div>
+      <p class="menu-footnote">A sample of our seasonal menu. Please ask our team about allergens and dietary requirements.</p>
+    </section>
+
+    <section class="quote-band"><span class="quote-flower">✳</span><blockquote>“The loveliest little corner<br>of your everyday.”</blockquote><p>— THE EMBER & OAK WAY</p></section>
+
+    <section class="space-section section-pad" id="space">
+      <div class="section-heading"><div><div class="section-kicker">03 / MAKE YOURSELF AT HOME</div><h2>A space for<br><em>the in-between.</em></h2></div><p>Sun-drenched mornings, catch-ups that run late, and one more chapter before heading home.</p></div>
+      <div class="gallery">
+        <figure class="gallery-large"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1300&q=85" alt="Cosy cafe seating with natural textures"><figcaption>YOUR EVERYDAY HIDEAWAY <span>01</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=900&q=85" alt="Coffee and pastries on a wooden cafe table"><figcaption>THE LITTLE DETAILS <span>02</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=85" alt="Barista preparing coffee"><figcaption>MADE WITH CARE <span>03</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="visit-section section-pad" id="visit">
+      <div class="visit-card"><div class="section-kicker">04 / YOUR TABLE IS WAITING</div><h2>See you<br><em>soon?</em></h2><p>Drop in, grab your favourite spot and let us make you something lovely.</p><a class="button button-light" href="mailto:hello@emberandoak.example">Say hello <span>↗</span></a><div class="visit-flower">✳</div></div>
+      <div class="visit-details"><div><span class="detail-label">FIND OUR LITTLE CORNER</span><h3>12 Market Lane<br>Wolverhampton, WV1 1AA</h3><a class="underlined-link" href="https://maps.google.com/?q=Wolverhampton+city+centre" target="_blank" rel="noreferrer">Get directions ↗</a></div><div class="opening-hours"><span class="detail-label">WHEN THE DOORS ARE OPEN</span><p><span>Monday – Friday</span><b>8am – 4pm</b></p><p><span>Saturday</span><b>9am – 5pm</b></p><p><span>Sunday</span><b>9am – 3pm</b></p></div><div class="social-row"><span>COME SAY HI</span><a href="https://instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">IG ↗</a><a href="https://tiktok.com/" target="_blank" rel="noreferrer" aria-label="TikTok">TK ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#top">EMBER <i>&</i> OAK<span>COFFEE · KITCHEN · COMMUNITY</span></a><p>Good things take time. Make room for them.</p><span>© <span id="year"></span> EMBER & OAK. A FICTIONAL PORTFOLIO CONCEPT.</span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+</body>
+</html>
